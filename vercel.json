@@ -19,29 +19,10 @@
     { "source": "/beta/id", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=2d-explainer", "permanent": false },
     { "source": "/beta/ib", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=boxmaxxing", "permanent": false },
     { "source": "/beta/is", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=saad", "permanent": false },
-    { "source": "/beta/iv", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=saad-variation", "permanent": false },
-    { "source": "/id", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=2d-explainer", "permanent": false },
-    { "source": "/ib", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=boxmaxxing", "permanent": false },
-    { "source": "/is", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=saad", "permanent": false },
-    { "source": "/iv", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=saad-variation", "permanent": false },
-    { "source": "/td", "destination": "/waitlist?utm_source=tiktok&utm_medium=bio&utm_campaign=2d-explainer", "permanent": false },
-    { "source": "/tb", "destination": "/waitlist?utm_source=tiktok&utm_medium=bio&utm_campaign=boxmaxxing", "permanent": false },
-    { "source": "/ts", "destination": "/waitlist?utm_source=tiktok&utm_medium=bio&utm_campaign=saad", "permanent": false },
-    { "source": "/tv", "destination": "/waitlist?utm_source=tiktok&utm_medium=bio&utm_campaign=saad-variation", "permanent": false },
-    { "source": "/yd", "destination": "/waitlist?utm_source=youtube&utm_medium=bio&utm_campaign=2d-explainer", "permanent": false },
-    { "source": "/yb", "destination": "/waitlist?utm_source=youtube&utm_medium=bio&utm_campaign=boxmaxxing", "permanent": false },
-    { "source": "/ys", "destination": "/waitlist?utm_source=youtube&utm_medium=bio&utm_campaign=saad", "permanent": false },
-    { "source": "/yv", "destination": "/waitlist?utm_source=youtube&utm_medium=bio&utm_campaign=saad-variation", "permanent": false },
-    { "source": "/fd", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=2d-explainer", "permanent": false },
-    { "source": "/fb", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=boxmaxxing", "permanent": false },
-    { "source": "/fs", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=saad", "permanent": false },
-    { "source": "/fv", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=saad-variation", "permanent": false },
-    { "source": "/ia", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=breakdowns", "permanent": false },
-    { "source": "/ta", "destination": "/waitlist?utm_source=tiktok&utm_medium=bio&utm_campaign=breakdowns", "permanent": false },
-    { "source": "/ya", "destination": "/waitlist?utm_source=youtube&utm_medium=bio&utm_campaign=breakdowns", "permanent": false },
-    { "source": "/fa", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=breakdowns", "permanent": false },
-    { "source": "/ir", "destination": "/waitlist?utm_source=instagram&utm_medium=bio&utm_campaign=saad-variation-reels", "permanent": false },
-    { "source": "/fr", "destination": "/waitlist?utm_source=facebook&utm_medium=bio&utm_campaign=saad-variation-reels", "permanent": false }
+    { "source": "/beta/iv", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=saad-variation", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/:bio([ityf][dbsva]|[if]r)", "destination": "/api/bio-link?bio=:bio" }
   ],
   "headers": [
     {

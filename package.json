@@ -3,6 +3,7 @@
   "private": true,
   "description": "amboapp.ai: static pages plus the Vercel functions in api/",
   "dependencies": {
-    "@vercel/blob": "2.8.2"
+    "@vercel/blob": "2.8.2",
+    "@vercel/functions": "^4.0.1"
   }
 }
