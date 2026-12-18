@@ -22,7 +22,8 @@
     { "source": "/beta/iv", "destination": "/beta?utm_source=instagram&utm_medium=bio&utm_campaign=saad-variation", "permanent": false }
   ],
   "rewrites": [
-    { "source": "/:bio([ityf][dbsva]|[if]r)", "destination": "/api/bio-link?bio=:bio" }
+    { "source": "/:bio([ityf][dbsva]|[if]r)", "destination": "/api/bio-link?bio=:bio" },
+    { "source": "/:creator(stas)", "destination": "/api/bio-link?creator=:creator" }
   ],
   "headers": [
     {
