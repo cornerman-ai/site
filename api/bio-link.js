@@ -8,7 +8,7 @@ const { waitUntil } = require('@vercel/functions');
 const PLATFORMS = { i: 'instagram', t: 'tiktok', y: 'youtube', f: 'facebook' };
 const STYLES = { d: '2d-explainer', b: 'boxmaxxing', s: 'saad', v: 'saad-variation', a: 'breakdowns', r: 'saad-variation-reels' };
 // Creators with their own link (also in vercel.json's rewrites)
-const CREATORS = ['stas'];
+const CREATORS = ['stas', 'ross'];
 // Link previews and crawlers (Facebook, Slack, WhatsApp, Google...) get the redirect but aren't clicks
 const BOT_RE = /bot|crawl|spider|preview|facebookexternalhit|facebookcatalog|meta-external|whatsapp\/|curl|python|headless/i;
 

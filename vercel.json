@@ -23,7 +23,7 @@
   ],
   "rewrites": [
     { "source": "/:bio([ityf][dbsva]|[if]r)", "destination": "/api/bio-link?bio=:bio" },
-    { "source": "/:creator(stas)", "destination": "/api/bio-link?creator=:creator" }
+    { "source": "/:creator(stas|ross)", "destination": "/api/bio-link?creator=:creator" }
   ],
   "headers": [
     {
